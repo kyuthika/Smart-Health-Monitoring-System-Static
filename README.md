@@ -109,15 +109,6 @@ The project uses `cleaned_water_quality_dataset.csv`, containing:
 
 ---
 
-## 🚀 Getting Started
-
-1. Clone or download the repository.
-2. Open the project folder in Visual Studio Code.
-3. Install the Live Server extension.
-4. Open `login.html` using Live Server to launch the frontend.
-
----
-
 ## Project Scope
 
 - Static dataset-based water quality assessment.
