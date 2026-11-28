@@ -9,7 +9,7 @@
         content="width=device-width, initial-scale=1.0">
 
     <title>
-        Smart Health Monitoring System
+        Login Page
     </title>
 
     <link rel="stylesheet"
@@ -19,171 +19,113 @@
 
 <body>
 
-    <!-- NAVBAR -->
+    <div class="login-container">
 
-    <header class="navbar">
+        <div class="login-box">
 
-        <div class="logo">
+            <h1 id="loginTitle">
 
-            <img src="logo.jpg"
-                alt="Logo"
-                class="site-logo">
+                Smart Health Monitoring System For Water Quality Assessment
 
-            <h2 id="title">
+            </h1>
 
-                Smart Health Monitoring System
+            <!-- VILLAGE -->
 
-            </h2>
+            <div class="input-group">
 
-        </div>
+                <label id="villageLabel">
 
-        <!-- NAV LINKS -->
+                    Village Name
 
-        <nav class="nav-links">
+                </label>
 
-            <a href="index.html"
-                id="homeText">
+                <input
+                    type="text"
+                    id="villageInput"
+                    placeholder="Enter Village Name"
+                    required>
 
-                Home
+            </div>
 
-            </a>
+            <!-- RIVER -->
 
-            <a href="graph.html"
-                id="graphText">
+            <div class="input-group">
 
-                Graphs
+                <label id="riverLabel">
 
-            </a>
+                    River Flowing Through Region
 
-            <a href="alerts.html"
-                id="alertText">
+                </label>
 
-                Alerts
+                <input
+                    type="text"
+                    id="riverInput"
+                    placeholder="Enter River Name"
+                    required>
 
-            </a>
+            </div>
 
-            <a href="diseases.html"
-                id="diseaseText">
+            <!-- LANGUAGE -->
 
-                Diseases
+            <div class="input-group">
 
-            </a>
+                <label id="languageLabel">
 
-        </nav>
+                    Choose Language
 
-        <!-- RIGHT -->
+                </label>
 
-        <div class="nav-right">
+                <select id="languageSwitcher">
 
-            <button class="logout-btn"
-                id="logoutBtn">
+                    <option value="en">
 
-                Logout
+                        English
+
+                    </option>
+
+                    <option value="hi">
+
+                        Hindi
+
+                    </option>
+
+                    <option value="kn">
+
+                        Kannada
+
+                    </option>
+
+                    <option value="ta">
+
+                        Tamil
+
+                    </option>
+
+                    <option value="te">
+
+                        Telugu
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button
+                class="login-btn"
+                onclick="goToHome()">
+
+                Enter Home Page
 
             </button>
 
         </div>
 
-    </header>
+    </div>
 
-    <!-- HERO SECTION -->
-
-    <section class="hero">
-
-        <!-- SENSOR TABLE -->
-
-        <table class="sensor-table">
-
-            <tr>
-
-                <th id="phHead">
-                    pH
-                </th>
-
-                <th id="turbidityHead">
-                    Turbidity
-                </th>
-
-                <th id="oxygenHead">
-                    Dissolved Oxygen
-                </th>
-
-                <th id="bodHead">
-                    BOD
-                </th>
-
-                <th id="codHead">
-                    COD
-                </th>
-
-            </tr>
-
-            <tr>
-
-                <td id="phValue"></td>
-
-                <td id="turbidityValue"></td>
-
-                <td id="oxygenValue"></td>
-
-                <td id="bodValue"></td>
-
-                <td id="codValue"></td>
-
-            </tr>
-
-            <tr>
-
-                <th id="nitrateHead">
-                    Nitrate
-                </th>
-
-                <th id="phosphateHead">
-                    Phosphate
-                </th>
-
-                <th id="metalsHead">
-                    Heavy Metals
-                </th>
-
-                <th id="tempHead">
-                    Temperature
-                </th>
-
-                <th>
-                    Status
-                </th>
-
-            </tr>
-
-            <tr>
-
-                <td id="nitrateValue"></td>
-
-                <td id="phosphateValue"></td>
-
-                <td id="metalsValue"></td>
-
-                <td id="tempValue"></td>
-
-                <td id="statusValue"></td>
-
-            </tr>
-
-        </table>
-
-        <!-- WATER STATUS -->
-
-        <div class="recommendation"
-            id="recommendation">
-
-        </div>
-
-    </section>
-
-    <script src="script.js">
-
-    </script>
+    <script src="login.js"></script>
 
 </body>
 
