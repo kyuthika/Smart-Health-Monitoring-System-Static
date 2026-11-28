@@ -1,0 +1,55 @@
+Village,River,pH,Turbidity,Dissolved_Oxygen,BOD,COD,Nitrate,Phosphate,Heavy_Metals,Temperature,Status,Diseases,Crop_Recommendation
+Tumkur,Tungabhadra,5.6,1,4,2.8,36,17,4.2,0.23,22,Unsafe,"Typhoid,Hepatitis,Dysentery",Not Suitable
+Mandya,Tungabhadra,8.5,15,7,4.9,12,20,3.5,0.17,29,Unsafe,"Diarrhea,Typhoid,Hepatitis",Not Suitable
+Chikmagalur,Kabini,7.2,14,5.3,1.7,49,17,2.6,0.02,24,Moderate,"Diarrhea,Typhoid","Groundnut,Maize"
+Mysore,Tungabhadra,8.1,10,6.8,9.4,16,9,3.1,0.14,33,Unsafe,"Diarrhea,Cholera,Hepatitis,Dengue",Not Suitable
+Shimoga,Hemavathi,6.6,14,6.6,8,15,2,3.5,0.13,25,Unsafe,"Diarrhea,Cholera,Hepatitis",Not Suitable
+Chikmagalur,Tunga,5.6,14,5.2,5.7,31,30,4.4,0.18,27,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis,Dysentery",Not Suitable
+Davangere,Tunga,6.9,10,4.3,8.6,12,24,3.3,0.17,36,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis,Dengue",Not Suitable
+Bellary,Hemavathi,5.9,14,5,7.8,21,8,3.5,0.2,29,Unsafe,"Diarrhea,Cholera,Hepatitis,Dysentery",Not Suitable
+Bellary,Tungabhadra,5.7,13,5.1,4.7,50,21,3.9,0.03,33,Unsafe,"Diarrhea,Typhoid,Dysentery,Dengue",Not Suitable
+Shimoga,Bhadra,7.6,12,5.7,7.4,22,20,2.2,0.1,24,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis",Not Suitable
+Kolar,Hemavathi,8.1,12,5.7,6.1,46,22,3.2,0.14,22,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis",Not Suitable
+Chikmagalur,Krishna,6.6,10,6.9,10,10,21,3.6,0.17,22,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis",Not Suitable
+Tumkur,Kaveri,5.8,4,6.4,7.1,46,7,0.7,0.03,31,Moderate,"Cholera,Dysentery","Maize,Cotton"
+Kolar,Tunga,8,10,6.7,4.3,48,11,2.1,0.16,34,Unsafe,"Diarrhea,Hepatitis,Dengue",Not Suitable
+Mysore,Krishna,7.4,8,6,3.2,50,27,3.3,0.1,36,Unsafe,"Diarrhea,Typhoid,Hepatitis,Dengue",Not Suitable
+Kolar,Bhadra,5.5,11,7.6,6.5,28,7,3.7,0.18,24,Unsafe,"Diarrhea,Cholera,Hepatitis,Dysentery",Not Suitable
+Raichur,Krishna,7.5,15,7,9.4,28,18,4.7,0.04,22,Unsafe,"Diarrhea,Cholera,Typhoid",Not Suitable
+Hassan,Krishna,7.3,7,7.9,5.4,37,20,3.1,0.06,31,Unsafe,"Cholera,Typhoid,Hepatitis",Not Suitable
+Kolar,Kabini,6.6,2,3.7,9.8,34,3,1.2,0.1,23,Moderate,"Cholera,Hepatitis","Maize,Cotton"
+Shimoga,Tunga,5.8,4,4.9,8,30,27,4.8,0.19,23,Unsafe,"Cholera,Typhoid,Hepatitis,Dysentery",Not Suitable
+Bellary,Kabini,5.8,12,4.1,4.3,45,29,1.1,0.23,26,Unsafe,"Diarrhea,Typhoid,Hepatitis,Dysentery",Not Suitable
+Davangere,Kabini,8,5,4.6,8.8,21,19,1.6,0.07,32,Unsafe,"Cholera,Typhoid,Hepatitis",Not Suitable
+Kolar,Kaveri,5.6,8,4,3.7,30,21,2.4,0.03,27,Unsafe,"Diarrhea,Typhoid,Dysentery",Not Suitable
+Raichur,Tungabhadra,6.3,4,3,2.6,13,17,2.7,0.22,35,Unsafe,"Typhoid,Hepatitis,Dengue",Not Suitable
+Bellary,Tunga,5.8,3,7.9,7.4,10,23,2.6,0.14,32,Unsafe,"Cholera,Typhoid,Hepatitis,Dysentery",Not Suitable
+Mandya,Kaveri,7.9,2,4,7.4,44,9,4.5,0.22,22,Moderate,"Cholera,Hepatitis","Maize,Cotton"
+Raichur,Kaveri,5.4,4,7.1,4.1,49,15,2.5,0.1,36,Unsafe,"Hepatitis,Dysentery,Dengue",Not Suitable
+Raichur,Kabini,7,9,6,1.9,39,23,4.9,0.05,29,Moderate,"Diarrhea,Typhoid","Groundnut,Maize"
+Shimoga,Krishna,8.4,12,5.8,5.9,22,10,1.3,0.02,23,Moderate,"Diarrhea,Cholera","Maize,Cotton"
+Chikmagalur,Hemavathi,6.4,13,7.4,1.8,23,19,2.3,0.04,30,Moderate,"Diarrhea,Typhoid","Maize,Cotton"
+Kolar,Tungabhadra,7.3,2,7.1,5.2,44,7,3.3,0.14,31,Moderate,"Cholera,Hepatitis","Groundnut,Maize"
+Mandya,Krishna,6.7,7,5.7,1.3,33,12,4,0.05,26,Safe,None,"Wheat,Cotton"
+Mysore,Tunga,5.5,2,3.9,4.3,38,17,1.6,0.12,26,Unsafe,"Typhoid,Hepatitis,Dysentery",Not Suitable
+Bellary,Kaveri,7.3,12,2.8,6.1,43,9,3.4,0.09,22,Unsafe,"Diarrhea,Cholera,Hepatitis",Not Suitable
+Hassan,Bhadra,5.7,10,4,7.2,10,29,2,0.08,22,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis,Dysentery",Not Suitable
+Tumkur,Bhadra,7,5,2.7,1.2,29,6,0.7,0.14,31,Moderate,Hepatitis,"Groundnut,Maize"
+Hassan,Tungabhadra,7.3,2,6.6,6.3,17,13,4.7,0.1,33,Unsafe,"Cholera,Hepatitis,Dengue",Not Suitable
+Mysore,Bhadra,7.9,1,6.6,6.6,45,21,4.4,0.23,27,Unsafe,"Cholera,Typhoid,Hepatitis",Not Suitable
+Mysore,Hemavathi,5.5,4,3.2,3.2,43,15,2.5,0.08,33,Unsafe,"Hepatitis,Dysentery,Dengue",Not Suitable
+Tumkur,Tunga,5.4,5,7,1.3,27,13,0.6,0.2,34,Unsafe,"Hepatitis,Dysentery,Dengue",Not Suitable
+Shimoga,Tungabhadra,7.2,15,5.1,7.1,28,14,1.5,0.23,22,Unsafe,"Diarrhea,Cholera,Hepatitis",Not Suitable
+Mysore,Kaveri,7.7,1,2.9,8.1,35,11,1,0.2,29,Moderate,"Cholera,Hepatitis","Groundnut,Maize"
+Davangere,Tungabhadra,7.4,3,3.2,5.9,15,13,2.9,0.11,27,Moderate,"Cholera,Hepatitis","Groundnut,Maize"
+Mandya,Tunga,5.3,12,5,1.6,47,17,1.2,0.06,31,Unsafe,"Diarrhea,Typhoid,Hepatitis,Dysentery",Not Suitable
+Tumkur,Kabini,6.1,5,7.3,3.9,34,23,3.6,0.03,22,Moderate,Typhoid,"Groundnut,Maize"
+Chikmagalur,Tungabhadra,6.3,15,2.8,7.6,13,15,4.8,0.11,22,Unsafe,"Diarrhea,Cholera,Hepatitis",Not Suitable
+Bellary,Bhadra,5.6,13,7,2.5,30,5,3.6,0.02,27,Moderate,"Diarrhea,Dysentery","Groundnut,Maize"
+Hassan,Kaveri,8.1,3,3.1,6.1,49,2,4.5,0.08,33,Unsafe,"Cholera,Hepatitis,Dengue",Not Suitable
+Hassan,Tunga,7.3,10,7.2,9.4,50,13,2.3,0.01,35,Unsafe,"Diarrhea,Cholera,Dengue",Not Suitable
+Raichur,Tunga,5.9,13,5.5,6.5,48,21,2.2,0.24,36,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis,Dysentery,Dengue",Not Suitable
+Mandya,Kabini,6.3,7,5.8,6.6,27,21,1.6,0.23,28,Unsafe,"Cholera,Typhoid,Hepatitis",Not Suitable
+Shimoga,Kaveri,5.6,3,3.6,2.2,16,16,0.6,0.03,27,Moderate,"Typhoid,Dysentery","Maize,Cotton"
+Mandya,Bhadra,5.8,13,3,9.3,14,4,2.5,0.05,30,Unsafe,"Diarrhea,Cholera,Dysentery",Not Suitable
+Bellary,Krishna,8,13,3.5,9.4,17,25,4.6,0.22,27,Unsafe,"Diarrhea,Cholera,Typhoid,Hepatitis",Not Suitable

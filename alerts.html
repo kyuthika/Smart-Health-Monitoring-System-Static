@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Alerts</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img src="logo.jpg"
+                alt="Logo"
+                class="site-logo">
+
+            <h2 id="mainTitle">
+                Smart Health Monitoring System
+            </h2>
+
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html" id="homeText">
+                Home
+            </a>
+
+            <a href="graph.html" id="graphText">
+                Graphs
+            </a>
+
+            <a href="alerts.html" id="alertText">
+                Alerts
+            </a>
+
+            <a href="diseases.html" id="diseaseText">
+                Diseases
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- ALERT SECTION -->
+
+    <section class="extra-section">
+
+        <h1 id="healthAlertTitle">
+            Health Alerts
+        </h1>
+
+        <div id="alertContainer"></div>
+
+        <!-- CROP RECOMMENDATION -->
+
+        <div class="crop-box">
+
+            <h2 id="cropTitle">
+                Crop Recommendation
+            </h2>
+
+            <div id="cropStatus"
+                class="crop-status">
+            </div>
+
+            <p id="cropText" style="display: none;">
+                Recommended crops based on current water quality:
+            </p>
+
+            <ul id="cropList" style="display: none;">
+            </ul>
+
+        </div>
+
+    </section>
+
+    <script src="alerts.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Smart Health Monitoring System
+    </title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img src="logo.jpg"
+                alt="Logo"
+                class="site-logo">
+
+            <h2 id="title">
+
+                Smart Health Monitoring System
+
+            </h2>
+
+        </div>
+
+        <!-- NAV LINKS -->
+
+        <nav class="nav-links">
+
+            <a href="index.html"
+                id="homeText">
+
+                Home
+
+            </a>
+
+            <a href="graph.html"
+                id="graphText">
+
+                Graphs
+
+            </a>
+
+            <a href="alerts.html"
+                id="alertText">
+
+                Alerts
+
+            </a>
+
+            <a href="diseases.html"
+                id="diseaseText">
+
+                Diseases
+
+            </a>
+
+        </nav>
+
+        <!-- RIGHT -->
+
+        <div class="nav-right">
+
+            <button class="logout-btn"
+                id="logoutBtn">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <!-- SENSOR TABLE -->
+
+        <table class="sensor-table">
+
+            <tr>
+
+                <th id="phHead">
+                    pH
+                </th>
+
+                <th id="turbidityHead">
+                    Turbidity
+                </th>
+
+                <th id="oxygenHead">
+                    Dissolved Oxygen
+                </th>
+
+                <th id="bodHead">
+                    BOD
+                </th>
+
+                <th id="codHead">
+                    COD
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td id="phValue"></td>
+
+                <td id="turbidityValue"></td>
+
+                <td id="oxygenValue"></td>
+
+                <td id="bodValue"></td>
+
+                <td id="codValue"></td>
+
+            </tr>
+
+            <tr>
+
+                <th id="nitrateHead">
+                    Nitrate
+                </th>
+
+                <th id="phosphateHead">
+                    Phosphate
+                </th>
+
+                <th id="metalsHead">
+                    Heavy Metals
+                </th>
+
+                <th id="tempHead">
+                    Temperature
+                </th>
+
+                <th>
+                    Status
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td id="nitrateValue"></td>
+
+                <td id="phosphateValue"></td>
+
+                <td id="metalsValue"></td>
+
+                <td id="tempValue"></td>
+
+                <td id="statusValue"></td>
+
+            </tr>
+
+        </table>
+
+        <!-- WATER STATUS -->
+
+        <div class="recommendation"
+            id="recommendation">
+
+        </div>
+
+    </section>
+
+    <script src="script.js">
+
+    </script>
+
+</body>
+
+</html>

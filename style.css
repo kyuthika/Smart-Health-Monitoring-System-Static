@@ -1,0 +1,420 @@
+/* =========================================================
+   SMART HEALTH MONITORING SYSTEM
+   Shared styles for login, dashboard, graphs, alerts and diseases
+   ========================================================= */
+
+/* ---------- Global reset and page background ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #17324d;
+    background: linear-gradient(135deg, #eaf7f5 0%, #eef4ff 100%);
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+/* ---------- Navigation bar ---------- */
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: #073b4c;
+    color: #fff;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.16);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.site-logo {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.logo h2 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(17px, 2vw, 23px);
+    line-height: 1.25;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 10px 15px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 7px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.nav-links a:hover {
+    background: #087e8b;
+    transform: translateY(-1px);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.logout-btn {
+    padding: 10px 17px;
+    color: #fff;
+    background: #d1495b;
+    border: 0;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: #b83245;
+}
+
+/* ---------- Dashboard ---------- */
+.hero {
+    width: min(1200px, 92%);
+    margin: 42px auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(22, 55, 80, 0.10);
+    overflow-x: auto;
+}
+
+.sensor-table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: collapse;
+    text-align: center;
+    overflow: hidden;
+}
+
+.sensor-table th,
+.sensor-table td {
+    padding: 15px 12px;
+    border: 1px solid #dce8ee;
+}
+
+.sensor-table th {
+    color: #fff;
+    background: #087e8b;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.sensor-table td {
+    color: #17324d;
+    background: #f7fbfc;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sensor-table tr:nth-child(4) th {
+    background: #05668d;
+}
+
+.recommendation {
+    margin-top: 24px;
+    padding: 18px 20px;
+    color: #14532d;
+    background: #e8f7ed;
+    border-left: 5px solid #2e9d62;
+    border-radius: 9px;
+    line-height: 1.6;
+}
+
+/* ---------- Graph, alerts and diseases pages ---------- */
+.extra-section {
+    width: min(1100px, 92%);
+    min-height: 300px;
+    margin: 42px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(22, 55, 80, 0.10);
+}
+
+.extra-section h1 {
+    margin: 0 0 26px;
+    color: #07566b;
+    text-align: center;
+    font-size: clamp(25px, 3vw, 34px);
+}
+
+#waterChart {
+    display: block;
+    width: 100% !important;
+    max-height: 480px;
+    margin: 0 auto;
+}
+
+#alertContainer,
+#diseaseContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+/* Generic styling for alert/disease cards created by JavaScript */
+#alertContainer > *,
+#diseaseContainer > * {
+    padding: 20px;
+    background: #f7fbfc;
+    border: 1px solid #dce8ee;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(22, 55, 80, 0.06);
+    line-height: 1.6;
+}
+
+#alertContainer h2,
+#alertContainer h3,
+#diseaseContainer h2,
+#diseaseContainer h3 {
+    margin-top: 0;
+    color: #07566b;
+}
+
+.crop-box {
+    margin-top: 30px;
+    padding: 24px;
+    background: #f4faf7;
+    border: 1px solid #d7eee0;
+    border-radius: 12px;
+}
+
+.crop-box h2 {
+    margin-top: 0;
+    color: #176b45;
+}
+
+.crop-status {
+    margin: 15px 0;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.crop-status.safe {
+    color: #176b45;
+    background: #e2f5e9;
+    border: 1px solid #b8e4c7;
+}
+
+.crop-status.warning {
+    color: #8a5700;
+    background: #fff3d6;
+    border: 1px solid #f1d28b;
+}
+
+.crop-status.danger {
+    color: #9f2532;
+    background: #fde8e9;
+    border: 1px solid #f2bfc3;
+}
+
+#cropText {
+    line-height: 1.6;
+}
+
+#cropList {
+    padding-left: 24px;
+    line-height: 1.9;
+}
+
+/* ---------- Login page ---------- */
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(0, 25, 35, 0.58), rgba(0, 25, 35, 0.58)),
+        url("water.jpg") center / cover no-repeat fixed;
+}
+
+.login-box {
+    width: min(460px, 100%);
+    padding: 38px;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    box-shadow: 0 12px 38px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(12px);
+}
+
+.login-box h1 {
+    margin: 0 0 30px;
+    color: #fff;
+    text-align: center;
+    font-size: clamp(23px, 3vw, 30px);
+    line-height: 1.35;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    margin-bottom: 9px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 13px 14px;
+    color: #17324d;
+    background: #fff;
+    border: 1px solid #d5e0e5;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #35b7bd;
+    box-shadow: 0 0 0 3px rgba(53, 183, 189, 0.2);
+}
+
+.login-btn {
+    width: 100%;
+    margin-top: 5px;
+    padding: 14px;
+    color: #fff;
+    background: #138a50;
+    border: 0;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+    background: #0d6f3f;
+    transform: translateY(-1px);
+}
+
+/* ---------- Responsive layout ---------- */
+@media (max-width: 850px) {
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 18px 4%;
+    }
+
+    .logo {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        padding: 9px 11px;
+    }
+
+    .hero,
+    .extra-section {
+        margin-top: 25px;
+        padding: 22px;
+    }
+}
+
+@media (max-width: 520px) {
+    .site-logo {
+        width: 44px;
+        height: 44px;
+    }
+
+    .logo h2 {
+        font-size: 17px;
+    }
+
+    .nav-links a {
+        padding: 8px 9px;
+        font-size: 14px;
+    }
+
+    .hero,
+    .extra-section {
+        width: 94%;
+        padding: 16px;
+    }
+
+    .login-box {
+        padding: 27px 21px;
+    }
+}
+/* SAFE CROP STATUS */
+
+.crop-status.safe {
+    background: #e8f7ed;
+    color: #166534;
+    border-left: 5px solid #16a34a;
+}
+
+/* MODERATE CROP STATUS */
+
+.crop-status.moderate {
+    background: #eff6ff;
+    color: #1e40af;
+    border-left: 5px solid #2563eb;
+}
+
+/* UNSAFE CROP STATUS */
+
+.crop-status.danger {
+    background: #fef2f2;
+    color: #991b1b;
+    border-left: 5px solid #dc2626;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
