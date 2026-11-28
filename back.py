@@ -1,7 +1,13 @@
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 import pandas as pd
+import os
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+df = pd.read_csv(
+    os.path.join(BASE_DIR, "cleaned_water_quality_dataset.csv")
+)
 app = Flask(__name__)
 
 CORS(app)
