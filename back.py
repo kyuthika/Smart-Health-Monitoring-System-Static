@@ -3,265 +3,183 @@ from flask_cors import CORS
 import pandas as pd
 import os
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-
-df = pd.read_csv(
-    os.path.join(BASE_DIR, "cleaned_water_quality_dataset.csv")
-)
 app = Flask(__name__)
-
 CORS(app)
 
-# LOAD CSV FILE
-try:
+# =====================================
+# LOAD STATIC DATASET
+# =====================================
 
-    df = pd.read_csv(
-        "cleaned_water_quality_dataset.csv"
-    )
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-    # REMOVE EXTRA SPACES
-    df.columns = (
-        df.columns
-        .str.strip()
-    )
+CSV_PATH = os.path.join(
+    BASE_DIR,
+    "cleaned_water_quality_dataset.csv"
+)
 
-    print(
-        "CSV Loaded Successfully"
-    )
+df = pd.read_csv(CSV_PATH)
 
-    print(
-        "\nCSV COLUMNS:\n"
-    )
+df.columns = df.columns.str.strip()
 
-    print(df.columns)
+df["Village"] = df["Village"].astype(str).str.strip()
+df["River"] = df["River"].astype(str).str.strip()
 
-except Exception as e:
-
-    print(
-        "CSV ERROR:",
-        e
-    )
-
-    df = pd.DataFrame()
+print("CSV Loaded Successfully")
+print("Total Records:", len(df))
 
 
+# =====================================
 # HOME ROUTE
-@app.route('/')
+# =====================================
+
+@app.route("/")
 def home():
 
     return jsonify({
-
-        "message":
-        "Water Quality Backend Running Successfully"
-
+        "message": "Water Quality Backend Running Successfully"
     })
 
 
-# WATER DATA ROUTE
-@app.route('/water-data')
+# =====================================
+# AVAILABLE LOCATIONS API
+# =====================================
+
+@app.route("/locations")
+def locations():
+
+    records = (
+        df[["Village", "River"]]
+        .dropna()
+        .drop_duplicates()
+    )
+
+    locations_data = {}
+
+    for _, row in records.iterrows():
+
+        village = row["Village"]
+        river = row["River"]
+
+        if village not in locations_data:
+
+            locations_data[village] = []
+
+        if river not in locations_data[village]:
+
+            locations_data[village].append(river)
+
+    return jsonify({
+        village: sorted(rivers)
+        for village, rivers in sorted(
+            locations_data.items()
+        )
+    })
+
+
+# =====================================
+# WATER QUALITY DATA API
+# =====================================
+
+@app.route("/water-data")
 def water_data():
 
-    village = request.args.get(
-        "village"
-    )
+    village = request.args.get("village")
+    river = request.args.get("river")
 
-    river = request.args.get(
-        "river"
-    )
-
-    # CHECK INPUT
     if not village or not river:
 
         return jsonify({
-
-            "message":
-            "Please provide village and river"
-
+            "message": "Please provide village and river"
         }), 400
 
+    # FILTER DATASET
 
-    # FILTER DATA
     result = df[
 
         (
-            df["Village"]
-            .astype(str)
-            .str.strip()
-            .str.lower()
-
+            df["Village"].str.lower()
             ==
-
-            village
-            .strip()
-            .lower()
+            village.strip().lower()
         )
 
         &
 
         (
-            df["River"]
-            .astype(str)
-            .str.strip()
-            .str.lower()
-
+            df["River"].str.lower()
             ==
-
-            river
-            .strip()
-            .lower()
+            river.strip().lower()
         )
 
     ]
 
+    # CHECK AVAILABLE DATA
 
-    # NO DATA FOUND
     if result.empty:
 
         return jsonify({
-
-            "message":
-            "No data found"
-
+            "message": "No data found for selected location"
         }), 404
 
-
-    # TAKE FIRST MATCHING ROW FROM CSV
+    # SELECT MATCHING RECORD
 
     row = result.iloc[0]
 
+    # RETURN WATER QUALITY DATA
 
-    # DEBUG PRINT
-    print("\nSELECTED ROW:\n")
-
-    print(row)
-
-    print("\n")
-
-
-    # RETURN JSON
     return jsonify({
 
         "Village":
-            str(
-                row.get(
-                    "Village",
-                    ""
-                )
-            ),
+            str(row["Village"]),
 
         "River":
-            str(
-                row.get(
-                    "River",
-                    ""
-                )
-            ),
+            str(row["River"]),
 
         "pH":
-            float(
-                row.get(
-                    "pH",
-                    0
-                )
-            ),
+            float(row["pH"]),
 
         "Turbidity":
-            float(
-                row.get(
-                    "Turbidity",
-                    0
-                )
-            ),
+            float(row["Turbidity"]),
 
         "Dissolved_Oxygen":
-            float(
-                row.get(
-                    "Dissolved_Oxygen",
-                    0
-                )
-            ),
+            float(row["Dissolved_Oxygen"]),
 
         "BOD":
-            float(
-                row.get(
-                    "BOD",
-                    0
-                )
-            ),
+            float(row["BOD"]),
 
         "COD":
-            float(
-                row.get(
-                    "COD",
-                    0
-                )
-            ),
+            float(row["COD"]),
 
         "Nitrate":
-            float(
-                row.get(
-                    "Nitrate",
-                    0
-                )
-            ),
+            float(row["Nitrate"]),
 
         "Phosphate":
-            float(
-                row.get(
-                    "Phosphate",
-                    0
-                )
-            ),
+            float(row["Phosphate"]),
 
         "Heavy_Metals":
-            float(
-                row.get(
-                    "Heavy_Metals",
-                    0
-                )
-            ),
+            float(row["Heavy_Metals"]),
 
         "Temperature":
-            float(
-                row.get(
-                    "Temperature",
-                    0
-                )
-            ),
+            float(row["Temperature"]),
 
         "Water_Status":
-            str(
-                row.get(
-                    "Status",
-                    ""
-                )
-            ),
+            str(row["Status"]),
 
         "Diseases":
-            str(
-                row.get(
-                    "Diseases",
-                    ""
-                )
-            ),
+            str(row["Diseases"]),
 
         "Crop_Recommendation":
-            str(
-                row.get(
-                    "Crop_Recommendation",
-                    ""
-                )
-            )
+            str(row["Crop_Recommendation"])
 
     })
 
 
+# =====================================
 # RUN SERVER
+# =====================================
+
 if __name__ == "__main__":
 
     app.run(
-
         debug=True,
         port=5000
-
     )

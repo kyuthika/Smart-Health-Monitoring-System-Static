@@ -1,3 +1,15 @@
+/* =====================================
+   BACKEND API
+===================================== */
+
+const API_BASE =
+    "https://smart-health-monitoring-system-static.onrender.com";
+
+
+/* =====================================
+   TRANSLATIONS
+===================================== */
+
 const translations = {
 
     en: {
@@ -9,19 +21,29 @@ const translations = {
             "Village Name",
 
         villagePlaceholder:
-            "Enter Village Name",
+            "Select Village",
 
         river:
             "River Flowing Through Region",
 
         riverPlaceholder:
-            "Enter River Name",
+            "Select River",
 
         language:
             "Choose Language",
 
         button:
-            "Enter Home Page"
+            "Enter Home Page",
+
+        loading:
+            "Loading available locations...",
+
+        error:
+            "Unable to load locations. Please refresh the page.",
+
+        validation:
+            "Please select a village and river."
+
     },
 
     hi: {
@@ -33,19 +55,29 @@ const translations = {
             "गांव का नाम",
 
         villagePlaceholder:
-            "गांव का नाम दर्ज करें",
+            "गांव चुनें",
 
         river:
             "क्षेत्र से बहने वाली नदी",
 
         riverPlaceholder:
-            "नदी का नाम दर्ज करें",
+            "नदी चुनें",
 
         language:
             "भाषा चुनें",
 
         button:
-            "होम पेज में प्रवेश करें"
+            "होम पेज में प्रवेश करें",
+
+        loading:
+            "स्थान लोड हो रहे हैं...",
+
+        error:
+            "स्थान लोड नहीं हो सके। पेज रीफ्रेश करें।",
+
+        validation:
+            "कृपया गांव और नदी चुनें।"
+
     },
 
     kn: {
@@ -57,19 +89,29 @@ const translations = {
             "ಗ್ರಾಮದ ಹೆಸರು",
 
         villagePlaceholder:
-            "ಗ್ರಾಮದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+            "ಗ್ರಾಮವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
 
         river:
             "ಪ್ರದೇಶದ ಮೂಲಕ ಹರಿಯುವ ನದಿ",
 
         riverPlaceholder:
-            "ನದಿಯ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+            "ನದಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
 
         language:
             "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
 
         button:
-            "ಮುಖಪುಟಕ್ಕೆ ಹೋಗಿ"
+            "ಮುಖಪುಟಕ್ಕೆ ಹೋಗಿ",
+
+        loading:
+            "ಸ್ಥಳಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+
+        error:
+            "ಸ್ಥಳಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.",
+
+        validation:
+            "ದಯವಿಟ್ಟು ಗ್ರಾಮ ಮತ್ತು ನದಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
     },
 
     ta: {
@@ -81,140 +123,394 @@ const translations = {
             "கிராமத்தின் பெயர்",
 
         villagePlaceholder:
-            "கிராமத்தின் பெயரை உள்ளிடவும்",
+            "கிராமத்தை தேர்ந்தெடுக்கவும்",
 
         river:
             "பகுதியில் ஓடும் நதி",
 
         riverPlaceholder:
-            "நதியின் பெயரை உள்ளிடவும்",
+            "நதியை தேர்ந்தெடுக்கவும்",
 
         language:
             "மொழியை தேர்ந்தெடுக்கவும்",
 
         button:
-            "முகப்பு பக்கத்திற்கு செல்லவும்"
+            "முகப்புப் பக்கத்திற்குச் செல்லவும்",
+
+        loading:
+            "இடங்கள் ஏற்றப்படுகின்றன...",
+
+        error:
+            "இடங்களை ஏற்ற முடியவில்லை. பக்கத்தை புதுப்பிக்கவும்.",
+
+        validation:
+            "கிராமம் மற்றும் நதியை தேர்ந்தெடுக்கவும்."
+
     },
 
     te: {
 
         loginTitle:
-            "నీటి నాణ్యత అంచనా కోసం స్మార్ట్ హెల్త్ మానిటరింగ్ సిస్టమ్",
+            "నీటి నాణ్యత అంచనా కోసం స్మార్ట్ ఆరోగ్య పర్యవేక్షణ వ్యవస్థ",
 
         village:
             "గ్రామం పేరు",
 
         villagePlaceholder:
-            "గ్రామం పేరును నమోదు చేయండి",
+            "గ్రామాన్ని ఎంచుకోండి",
 
         river:
             "ప్రాంతం గుండా ప్రవహించే నది",
 
         riverPlaceholder:
-            "నది పేరును నమోదు చేయండి",
+            "నదిని ఎంచుకోండి",
 
         language:
             "భాషను ఎంచుకోండి",
 
         button:
-            "హోమ్ పేజీకి వెళ్లండి"
+            "హోమ్ పేజీకి వెళ్లండి",
+
+        loading:
+            "ప్రదేశాలు లోడ్ అవుతున్నాయి...",
+
+        error:
+            "ప్రదేశాలను లోడ్ చేయలేకపోయాము. పేజీని రిఫ్రెష్ చేయండి.",
+
+        validation:
+            "దయచేసి గ్రామం మరియు నదిని ఎంచుకోండి."
+
     }
+
 };
 
 
-/* LANGUAGE CHANGE */
+/* =====================================
+   GET HTML ELEMENTS
+===================================== */
+
+const villageInput =
+    document.getElementById("villageInput");
+
+const riverInput =
+    document.getElementById("riverInput");
 
 const languageSwitcher =
-    document.getElementById(
-        "languageSwitcher"
-    );
+    document.getElementById("languageSwitcher");
 
-languageSwitcher.addEventListener(
-    "change",
-    updateLanguage
-);
+const loginButton =
+    document.querySelector(".login-btn");
+
+const loginMessage =
+    document.getElementById("loginMessage");
+
+
+/* =====================================
+   LOCATION DATA
+===================================== */
+
+let locationsData = {};
+
+let loadingState = "loading";
+
+
+/* =====================================
+   LOAD SAVED LANGUAGE
+===================================== */
+
+const savedLanguage =
+    localStorage.getItem("selectedLanguage") || "en";
+
+languageSwitcher.value =
+    translations[savedLanguage]
+        ? savedLanguage
+        : "en";
+
+
+/* =====================================
+   GET CURRENT LANGUAGE
+===================================== */
+
+function getLanguage() {
+
+    return translations[languageSwitcher.value]
+        || translations.en;
+
+}
+
+
+/* =====================================
+   UPDATE LANGUAGE
+===================================== */
 
 function updateLanguage() {
+
+    const lang = getLanguage();
+
+    localStorage.setItem(
+        "selectedLanguage",
+        languageSwitcher.value
+    );
+
+    document.documentElement.lang =
+        languageSwitcher.value;
+
+    document.getElementById(
+        "loginTitle"
+    ).innerText = lang.loginTitle;
+
+    document.getElementById(
+        "villageLabel"
+    ).innerText = lang.village;
+
+    document.getElementById(
+        "riverLabel"
+    ).innerText = lang.river;
+
+    document.getElementById(
+        "languageLabel"
+    ).innerText = lang.language;
+
+    loginButton.innerText = lang.button;
+
+    if (villageInput.options.length > 0) {
+
+        villageInput.options[0].text =
+            lang.villagePlaceholder;
+
+    }
+
+    if (riverInput.options.length > 0) {
+
+        riverInput.options[0].text =
+            lang.riverPlaceholder;
+
+    }
+
+    if (loadingState === "loading") {
+
+        loginMessage.innerText = lang.loading;
+
+    } else if (loadingState === "error") {
+
+        loginMessage.innerText = lang.error;
+
+    } else {
+
+        loginMessage.innerText = "";
+
+    }
+
+}
+
+
+/* =====================================
+   FETCH AVAILABLE LOCATIONS
+===================================== */
+
+async function loadLocations() {
+
+    villageInput.disabled = true;
+    riverInput.disabled = true;
+    loginButton.disabled = true;
+
+    loadingState = "loading";
+
+    updateLanguage();
+
+    try {
+
+        const response = await fetch(
+            `${API_BASE}/locations`
+        );
+
+        if (!response.ok) {
+
+            throw new Error(
+                `HTTP Error: ${response.status}`
+            );
+
+        }
+
+        locationsData = await response.json();
+
+        if (
+            !locationsData ||
+            Object.keys(locationsData).length === 0
+        ) {
+
+            throw new Error("No locations available");
+
+        }
+
+        populateVillages();
+
+        loadingState = "ready";
+
+        villageInput.disabled = false;
+
+        updateLanguage();
+
+    } catch (error) {
+
+        console.error(
+            "Location Loading Error:",
+            error
+        );
+
+        loadingState = "error";
+
+        villageInput.disabled = true;
+        riverInput.disabled = true;
+        loginButton.disabled = true;
+
+        updateLanguage();
+
+    }
+
+}
+
+
+/* =====================================
+   POPULATE VILLAGE DROPDOWN
+===================================== */
+
+function populateVillages() {
+
+    const lang = getLanguage();
+
+    villageInput.replaceChildren(
+
+        new Option(
+            lang.villagePlaceholder,
+            ""
+        )
+
+    );
+
+    Object.keys(locationsData)
+        .sort()
+        .forEach(village => {
+
+            villageInput.add(
+
+                new Option(
+                    village,
+                    village
+                )
+
+            );
+
+        });
+
+}
+
+
+/* =====================================
+   POPULATE RIVER DROPDOWN
+===================================== */
+
+function populateRivers() {
+
+    const lang = getLanguage();
+
+    const selectedVillage =
+        villageInput.value;
+
+    riverInput.replaceChildren(
+
+        new Option(
+            lang.riverPlaceholder,
+            ""
+        )
+
+    );
+
+    loginButton.disabled = true;
+
+    if (!selectedVillage) {
+
+        riverInput.disabled = true;
+
+        return;
+
+    }
+
+    const rivers =
+        locationsData[selectedVillage] || [];
+
+    rivers.forEach(river => {
+
+        riverInput.add(
+
+            new Option(
+                river,
+                river
+            )
+
+        );
+
+    });
+
+    riverInput.disabled =
+        rivers.length === 0;
+
+}
+
+
+/* =====================================
+   CHECK VALID SELECTION
+===================================== */
+
+function validateSelection() {
+
+    const village = villageInput.value;
+
+    const river = riverInput.value;
+
+    const validRivers =
+        locationsData[village] || [];
+
+    loginButton.disabled =
+
+        !village ||
+
+        !river ||
+
+        !validRivers.includes(river);
+
+}
+
+
+/* =====================================
+   GO TO HOME PAGE
+===================================== */
+
+function goToHome() {
+
+    const village =
+        villageInput.value;
+
+    const river =
+        riverInput.value;
 
     const selectedLanguage =
         languageSwitcher.value;
 
-    localStorage.setItem(
-        "selectedLanguage",
-        selectedLanguage
-    );
+    const validRivers =
+        locationsData[village] || [];
 
-    const lang =
-        translations[selectedLanguage];
+    if (
+        !village ||
+        !river ||
+        !validRivers.includes(river)
+    ) {
 
-    document.getElementById(
-        "loginTitle"
-    ).innerText =
-        lang.loginTitle;
+        alert(getLanguage().validation);
 
-    document.getElementById(
-        "villageLabel"
-    ).innerText =
-        lang.village;
+        return;
 
-    document.getElementById(
-        "villageInput"
-    ).placeholder =
-        lang.villagePlaceholder;
-
-    document.getElementById(
-        "riverLabel"
-    ).innerText =
-        lang.river;
-
-    document.getElementById(
-        "riverInput"
-    ).placeholder =
-        lang.riverPlaceholder;
-
-    document.getElementById(
-        "languageLabel"
-    ).innerText =
-        lang.language;
-
-    document.querySelector(
-        ".login-btn"
-    ).innerText =
-        lang.button;
-}
-
-
-/* LOAD SAVED LANGUAGE */
-
-const savedLanguage =
-    localStorage.getItem(
-        "selectedLanguage"
-    ) || "en";
-
-languageSwitcher.value =
-    savedLanguage;
-
-updateLanguage();
-
-
-/* GO TO HOME */
-
-function goToHome() {
-
-    const selectedLanguage =
-        document.getElementById(
-            "languageSwitcher"
-        ).value;
-
-    const village =
-        document.getElementById(
-            "villageInput"
-        ).value;
-
-    const river =
-        document.getElementById(
-            "riverInput"
-        ).value;
+    }
 
     localStorage.setItem(
         "selectedLanguage",
@@ -233,5 +529,34 @@ function goToHome() {
 
     window.location.href =
         "home.html";
+
 }
 
+
+/* =====================================
+   EVENT LISTENERS
+===================================== */
+
+languageSwitcher.addEventListener(
+    "change",
+    updateLanguage
+);
+
+villageInput.addEventListener(
+    "change",
+    populateRivers
+);
+
+riverInput.addEventListener(
+    "change",
+    validateSelection
+);
+
+
+/* =====================================
+   INITIALIZE LOGIN PAGE
+===================================== */
+
+updateLanguage();
+
+loadLocations();

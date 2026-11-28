@@ -8,12 +8,9 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
-    <title>
-        Login Page
-    </title>
+    <title>Login Page</title>
 
-    <link rel="stylesheet"
-        href="style.css">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -25,51 +22,56 @@
 
             <h1 id="loginTitle">
 
-                Smart Health Monitoring System For Water Quality Assessment
+                Smart Health Monitoring System
+                For Water Quality Assessment
 
             </h1>
 
-            <!-- VILLAGE -->
+            <!-- VILLAGE DROPDOWN -->
 
             <div class="input-group">
 
-                <label id="villageLabel">
+                <label id="villageLabel" for="villageInput">
 
                     Village Name
 
                 </label>
 
-                <input
-                    type="text"
-                    id="villageInput"
-                    placeholder="Enter Village Name"
-                    required>
+                <select id="villageInput" required disabled>
+
+                    <option value="">
+                        Loading Villages...
+                    </option>
+
+                </select>
 
             </div>
 
-            <!-- RIVER -->
+            <!-- RIVER DROPDOWN -->
 
             <div class="input-group">
 
-                <label id="riverLabel">
+                <label id="riverLabel" for="riverInput">
 
                     River Flowing Through Region
 
                 </label>
 
-                <input
-                    type="text"
-                    id="riverInput"
-                    placeholder="Enter River Name"
-                    required>
+                <select id="riverInput" required disabled>
+
+                    <option value="">
+                        Select River
+                    </option>
+
+                </select>
 
             </div>
 
-            <!-- LANGUAGE -->
+            <!-- LANGUAGE SELECTION -->
 
             <div class="input-group">
 
-                <label id="languageLabel">
+                <label id="languageLabel" for="languageSwitcher">
 
                     Choose Language
 
@@ -78,48 +80,44 @@
                 <select id="languageSwitcher">
 
                     <option value="en">
-
                         English
-
                     </option>
 
                     <option value="hi">
-
                         Hindi
-
                     </option>
 
                     <option value="kn">
-
                         Kannada
-
                     </option>
 
                     <option value="ta">
-
                         Tamil
-
                     </option>
 
                     <option value="te">
-
                         Telugu
-
                     </option>
 
                 </select>
 
             </div>
 
-            <!-- BUTTON -->
+            <!-- LOGIN BUTTON -->
 
             <button
                 class="login-btn"
-                onclick="goToHome()">
+                onclick="goToHome()"
+                disabled>
 
                 Enter Home Page
 
             </button>
+
+            <p id="loginMessage"
+                role="status"
+                aria-live="polite">
+            </p>
 
         </div>
 
