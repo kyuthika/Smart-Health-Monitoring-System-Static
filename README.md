@@ -127,7 +127,4 @@ The project uses `cleaned_water_quality_dataset.csv`, containing:
 
 ---
 
-## 🔗 Project Link
-
-[View GitHub Repository](https://github.com/kyuthika/Smart-Health-Monitoring-System-Static)
 
