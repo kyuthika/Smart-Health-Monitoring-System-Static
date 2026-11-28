@@ -125,6 +125,5 @@ The project uses `cleaned_water_quality_dataset.csv`, containing:
 - Public health and water quality awareness.
 - Educational and agricultural awareness purposes.
 
----
 
 
